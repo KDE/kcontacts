@@ -37,8 +37,6 @@ set(EXCLUDE_DEPRECATED_BEFORE_AND_AT 0 CACHE STRING "Control the range of deprec
 option(USE_QML "Build the QML plugin" ON)
 option(BUILD_FUZZERS "Build KContacts fuzzers" OFF)
 
-set(KCONTACTS_LIB_VERSION ${KF_VERSION})
-
 set(kcontacts_version_header "${CMAKE_CURRENT_BINARY_DIR}/src/kcontacts_version.h")
 ecm_setup_version(PROJECT VARIABLE_PREFIX KCONTACTS
                         VERSION_HEADER "${kcontacts_version_header}"
