@@ -287,7 +287,7 @@ msgstr "Geografik joylaşuv"
 #, kde-format
 msgctxt "a person's title"
 msgid "Title"
-msgstr "Sarlavha"
+msgstr "Unvon"
 
 #: addressee.cpp:1098
 #, kde-format
